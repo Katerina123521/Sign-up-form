@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ODIN — Sign up</title>
+
+  <!-- Fonts (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- IMPORTANT: link your LOCAL stylesheet, not the Odin lesson URL -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- LEFT: image sidebar (background is set in CSS) -->
+    <aside class="sidebar">
+      <div class="logo-row">
+        <img class="odin-logo" src="images/photo2.png" alt="Odin logo">
+        <h1 class="brand">ODIN</h1>
+      </div>
+      <p class="credit">Photo by <a href="#" target="_blank" rel="noreferrer">Your Photographer</a></p>
+    </aside>
+
+    <!-- RIGHT: content -->
+    <main class="content">
+      <section class="intro">
+        <p><strong>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up now to get started.</strong> </p>
+        <p><strong>You know you want to.</strong> </p>
+      </section>
+
+
+      <section class="form-card">
+        <h2>Let's do this!</h2>
+        <form id="signupForm" action="#" method="post" novalidate>
+          <div class="grid">
+            <label>FIRST NAME
+              <input type="text" name="first_name" placeholder="Thor" required>
+            </label>
+            <label>LAST NAME
+              <input type="text" name="last_name" placeholder="Odinson" required>
+            </label>
+            <label>EMAIL
+              <input type="email" name="email" required>
+            </label>
+            <label>PHONE NUMBER
+              <input type="tel" name="phone" >
+            </label>
+            <label>PASSWORD
+              <input type="password" name="password" minlength="6" required>
+            </label>
+            <label>CONFIRM PASSWORD
+              <input type="password" name="confirm_password" minlength="6" required>
+            </label>
+          </div>
+          <button class="btn" type="submit">Create Account</button>
+        </form>
+      </section>
+
+      <div class="actions">
+        <button class="btn" type="submit" form="signupForm">Create Account</button>
+        <p class="login-text">Already have an account? <a href="#">Log in</a></p>
+      </div>
+
+
+    </main>
+  </div>
+</body>
+</html>
